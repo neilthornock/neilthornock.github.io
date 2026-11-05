@@ -1,0 +1,6 @@
+page shroom:
+generated 120 random pitches
+when two pitches were repeated (there were no threepeats), I struck the previous two pitches as an accented simultaneous dyad, and then repeated the pitch 11 times.
+When a group of 5 notes contained an augmented triad, I ordered the 5 pitches in descending order and repeated it 5 times.
+When I came across an 027, I arranged it as a quintal chord, sustained, and then the following pitch in the lowest octave, with the next pitch simultaneous above it.
+Everything else was intuitive—octave, accents, the ppp stuff in the LH, etc.

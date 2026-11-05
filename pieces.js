@@ -134,6 +134,14 @@ const pieces = {
   score: "/scores/thornock-neil-piano-sonata-18.pdf"
 },
 
+"piano-sonata-19": {
+  title: "Piano Sonata No. 19",
+  project: "Piano Sonatas",
+  instrumentation: "Piano",
+  description: `Listening to a lot of Schubert, I had initially planned to write a sprawling, discursive sonata in the spirit of his famous late ones, but in the end, the idea of a Schubert-like sonata that had been dissolved away to a few disjointed fragments seemed more in keeping with our 21st century world.`,
+  score: "/scores/thornock-neil-piano-sonata-19.pdf"
+},
+
 
 // OTHER PIANO
 
