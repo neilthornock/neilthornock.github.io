@@ -805,6 +805,21 @@
     <loc>https://neilthornock.org/blog/2026-06-01-more-fragments.html</loc>
   </url>
   <url>
+    <loc>https://neilthornock.org/blog/2026-12-03-fuguetude.html</loc>
+    <image:image>
+      <image:loc>https://neilthornock.org/images/etudes-fugue-opening.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://neilthornock.org/images/etudes-fugue-tone-row.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://neilthornock.org/images/fugue-end-of-sketch.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://neilthornock.org/images/tone-row-durations-matrix.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://neilthornock.org/gallery/</loc>
     <image:image>
       <image:loc>https://neilthornock.org/images/neil-tammy-new-ragtime.webp</image:loc>
