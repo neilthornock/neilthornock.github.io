@@ -143,6 +143,22 @@ const pieces = {
 },
 
 
+"piano-sonata-21": {
+  title: "Piano Sonata No. 21",
+  project: "Piano Sonatas",
+  instrumentation: "Piano",
+  description: `I like to repeat things. My students know that my advice will often consist of slapping repeat bars around a measure or two, and it’s an unusual piece of mine that doesn’t feature repeat bars. Here’s a page with lots and lots (and lots) of repeats.`,
+  score: "/scores/thornock-neil-piano-sonata-21.pdf"
+},
+
+"piano-sonata-22": {
+  title: "Piano Sonata No. 22",
+  project: "Piano Sonatas",
+  instrumentation: "Piano",
+  description: `A slow piece, a meditation, with no agenda other than to start somewhere and wander around. As a solidly intermediate pianist, I appreciate myself for writing music I can play without too much work. Thank you, me.`,
+  score: "/scores/thornock-neil-piano-sonata-22.pdf"
+},
+
 // OTHER PIANO
 
 cosmology: {
