@@ -827,6 +827,9 @@
   </url>
   <url>
     <loc>https://neilthornock.org/blog/2026-12-21-bolcom-etudes.html</loc>
+    <image:image>
+      <image:loc>https://neilthornock.org/images/bolcom-etudes-card.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://neilthornock.org/gallery/</loc>
