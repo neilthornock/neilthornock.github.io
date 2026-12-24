@@ -1366,7 +1366,7 @@ caithness: {
   project: "Hymn Settings"
 },
 
-"thee-hymn-harmonizations": {
+"three-hymn-harmonizations": {
   title: "Three Hymn Harmonizations",
   instrumentation: "Organ",
   movements: [
@@ -1994,7 +1994,11 @@ serenade: {
   
 "carillon-sonata-2": {
   title: "Sonata 2 (carillon)",
-  instrumentation: "Carillon"
+  instrumentation: "Carillon",
+  extScore: {
+    href: "https://www.gcna.org/music-store#!/PDF-Sonata-No-2-Timpanogos/p/275579181",
+    label: "Purchase score from GCNA ↗"
+  }
 },
 
 "carillon-sonata-3": {
@@ -2238,7 +2242,7 @@ edotudes: {
 "come-come-ye-saints-choir": {
   title: "Come, Come Ye Saints (choir)",
   instrumentation: "SATB Choir, Piano",
-  instrumentationFilters: "Choir",
+  instrumentationFilters: ["Choir"],
   description: `My friend Glenn Gordon invited a bunch of composers, including myself, to write new choral settings of the text “Come, Come Ye Saints.”`,
   score: "/scores/thornock-neil-come-come-ye-saints-choir.pdf",
   youtube: "https://www.youtube.com/watch?v=UCXOTsxc3OQ"
