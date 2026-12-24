@@ -192,8 +192,8 @@ suite: {
   score: "/scores/thornock-neil-suite.pdf"
 },
 
-stellalunasol: {
-  title: "Stella—Lunna—Sol",
+"stella-luna-sol": {
+  title: "Stella—Luna—Sol",
   score: "/scores/thornock-neil-stella-luna-sol.pdf",
   instrumentation: "Piano",
   youtube: "https://www.youtube.com/watch?v=hSor0HCBjsY"
@@ -201,21 +201,21 @@ stellalunasol: {
 
 // NEW RAGTIME
 
-lostwaltz1: {
+"lost-waltz-1": {
   title: "Lost Waltz No. 1",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-lost-waltz-1.pdf",
   youtube: "https://www.youtube.com/watch?v=L608QeodbS4"
 },
 
-lostwaltz2: {
+"lost-waltz-2": {
   title: "Lost Waltz No. 2",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-lost-waltz-2.pdf",
   youtube: "https://www.youtube.com/watch?v=59am0R9fFPI"
 },
 
-iridescentwaltz: {
+"iridescent-waltz": {
   title: "Iridescent Waltz",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-iridescent-waltz.pdf",
@@ -238,15 +238,15 @@ iridescentwaltz: {
   youtube: "https://youtu.be/UU7uB9AerEk"
 },
 
-cirrusclouds: {
+"cirrus-clouds": {
   title: "Cirrus Clouds",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-cirrus-clouds.pdf",
   project: "Waltzes"
 },
 
-fuselisnightmare: {
-  title: "Fuseli's Nightmare",
+"fuselis-nightmare": {
+  title: "Fuseli’s Nightmare",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-fuselis-nightmare.pdf",
   relatedPages: [
@@ -302,7 +302,7 @@ sonaragatina: {
   score: "/scores/thornock-neil-sonaragatina.pdf"
 },
 
-riverdeltabirds: {
+"river-delta-birds": {
   title: "River Delta Birds",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -315,27 +315,28 @@ riverdeltabirds: {
   score: "/scores/thornock-neil-river-delta-birds.pdf"
 },
 
-ragoveralostpenny: {
+"rag-over-a-lost-penny": {
   title: "Rag Over a Lost Penny",
   project: "New Ragtime",
+  description: `As a teen, I worked up Beethoven’s “Rage over a Lost Penny,” a piece I came to identify with as I played it here and there. And so, it was natural enough for me to appropriate it for my own artistic purposes. See also my piece <a href="https://neilthornock.org/?piece=rag-over-a-lost-key">“Rag over a Lost Key”</a>.`,
   instrumentation: "Piano",
   score: "/scores/thornock-neil-rag-over-a-lost-penny.pdf"
 },
 
-ragoveralostkey: {
+"rag-over-a-lost-key": {
   title: "Rag Over a Lost Key",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-rag-over-a-lost-key.pdf",
   description: `As a high school student, I attended
   a ragtime recital featuring a handful of William Bolcom's rags.
-  I already knew Joplin's rags, but this new twist on the genre inspired me.
-  Full of excitement, I ran home and wrote “Rag over a Lost Key.”
+  I already knew Joplin's rags, but this fresh twist on the genre inspired me.
+  Full of excitement, I ran home and wrote “Rag over a Lost Key.” Having Beethoven’s “Rage over a Lost Penny” under my belt at that time, the end of my piece quotes / mangles a part of Beethoven’s—and I felt pretty clever about the pun. (See also my piece <a href="https://neilthornock.org/?piece=rag-over-a-lost-penny">“Rag over a Lost Penny”</a>.)
   This is essentially the same piece I wrote as a 17-year-old,
-  but gussied up a bit after sitting unthought of four a few decades.`
+  but gussied up a bit after sitting unthought of for a few decades.`
 },
 
-notforanickel: {
+"not-for-a-nickel": {
   title: "Not for a Nickel",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -379,21 +380,21 @@ ackamarackus: {
   youtube: "https://youtu.be/da-1FVZwuag"
 },
 
-takeit: {
+"take-it": {
   title: "Take It",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-take-it.pdf"
 },
 
-sippinfrommykleinbottle: {
+"sippin-from-my-klein-bottle": {
   title: "Sippin from My Klein Bottle",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-sippin-from-my-klein-bottle.pdf"
 },
 
-radrag: {
+"rad-rag": {
   title: "Rad Rag",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -407,21 +408,21 @@ prismatic: {
   score: "/scores/thornock-neil-prismatic.pdf"
 },
 
-philosophersrag: {
+"philosophers-rag": {
   title: "Philosopher’s Rag",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-philosophers-rag.pdf"
 },
 
-octobermoon: {
+"october-moon": {
   title: "October Moon",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-october-moon.pdf"
 },
 
-mandelbrotsgrapefruit: {
+"mandelbrots-grapefruit": {
   title: "Mandelbrot’s Grapefruit",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -429,7 +430,7 @@ mandelbrotsgrapefruit: {
   youtube: "https://www.youtube.com/watch?v=bMTUMHiCGiA"
 },
 
-lakesiderevery: {
+"lakeside-revery": {
   title: "Lakeside Revery",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -443,7 +444,7 @@ jalopy: {
   score: "/scores/thornock-neil-jalopy.pdf"
 },
 
-intriguerag: {
+"intrigue-rag": {
   title: "Intrigue Rag",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -458,7 +459,7 @@ dodecarag: {
   description: `Begun on Schoenberg's 150th birthday.`
 },
 
-backyardchickens: {
+"backyard-chickens": {
   title: "Backyard Chickens",
   project: "New Ragtime",
   movements: [
@@ -480,7 +481,7 @@ backyardchickens: {
   youtube: "https://youtu.be/urqx7DFQ29M"
 },
 
-tangerineserenade: {
+"tangerine-serenade": {
   title: "Tangerine Serenade",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -488,14 +489,14 @@ tangerineserenade: {
   youtube: "https://www.youtube.com/watch?v=emHbvScOOvM"
 },
 
-spaceglider: {
+"space-glider": {
   title: "Space Glider",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-space-glider.pdf"
 },
 
-somethingspring: {
+"something-spring": {
   title: "Something Spring",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -503,7 +504,7 @@ somethingspring: {
   youtube: "https://www.youtube.com/watch?v=YLZrM_vdv6M"
 },
 
-ramshacklestrawberry: {
+"ramshackle-strawberry": {
   title: "Ramshackle Strawberry",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -517,7 +518,7 @@ meanderag: {
   score: "/scores/thornock-neil-meanderag.pdf"
 },
 
-maplecopterrag: {
+"maple-copters-rag": {
   title: "Maple Copters Rag",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -533,7 +534,7 @@ labyrinth: {
   youtube: "https://www.youtube.com/watch?v=FGTuGKahtSQ"
 },
 
-junicornrag: {
+"junicorn-rag": {
   title: "Junicorn Rag",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -549,14 +550,14 @@ fluxion: {
   youtube: "https://www.youtube.com/watch?v=rT4goBdBDvw"
 },
 
-dreamdance: {
+"dream-dance": {
   title: "Dream Dance",
   project: "New Ragtime",
   instrumentation: "Piano",
   score: "/scores/thornock-neil-dream-dance.pdf"
 },
 
-dallyrag: {
+"dally-rag": {
   title: "Dally Rag",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -564,7 +565,7 @@ dallyrag: {
   youtube: "https://www.youtube.com/watch?v=7AJFAiwfb64"
 },
 
-bluedoorstomp: {
+"blue-door-stomp": {
   title: "Blue Door Stomp",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -632,7 +633,7 @@ odyssey: {
   youtube: "https://www.youtube.com/watch?v=3m0yCJi7Ig4"
 },
 
-groovelitanies: {
+"groove-litanies": {
   title: "Groove Litanies",
   instrumentation: "Organ",
   score: "/scores/thornock-neil-groove-litanies.pdf",
@@ -741,11 +742,11 @@ groovelitanies: {
     project: "Millennium Book"
   },
 
-sixfuguesoncage: {
+"six-fugues-on-cage": {
   title: "Six Fugues on CAGE",
   instrumentation: "Organ",
   score: "/scores/thornock-neil-six-fugues-on-cage.pdf",
-  description: "Fugues on the name of Cage, about the most un-Cage-like homage one could make (though mine isn’t the first such set). Begun in the mid-2010s with most of the first fugue and the subjects for the other five; resumed and finished on 30 June 2026."
+  description: "Fugues on the name of Cage, about the most un-Cage-like homage one could make to John Cage (though mine isn’t the first such set). Begun in the mid-2010s with most of the first fugue and the subjects for the other five; resumed and finished on 30 June 2026."
 },
 
 "restless-iteration": {
@@ -1089,7 +1090,7 @@ visions: {
   kromatikon: {
     title: "Kromatikon",
     instrumentation: "Organ",
-    description: `Oh chromatic scales, how we love you! One of those obsessive pieces cut from the same cloth as <a href="https://neilthornock.org/?piece=seek-whence"><em>Seek Whence</em></a> or <a href="https://neilthornock.org/?piece=orbit><em>Orbit</em></a>.`,
+    description: `Oh chromatic scales, how we love you! One of those obsessive pieces cut from the same cloth as <a href="https://neilthornock.org/?piece=seek-whence"><em>Seek Whence</em></a> or <a href="https://neilthornock.org/?piece=orbit"><em>Orbit</em></a>.`,
     score: "/scores/thornock-neil-kromatikon.pdf"
   },
 
@@ -1245,7 +1246,7 @@ visions: {
   "beethovens-rule-britannia": {
     title: "Beethoven’s “Rule Britannia”",
     instrumentation: "Organ",
-    description: `Take Beethoven’s <em>5 Variations “Rule Britannia,”</em> switch it from piano (booorrrringggg) to organ (yay!), pump it full of 21st-century juice, and then decide not to finish the project—<em>voila!</em>—you have the makings of a quirky postmodern organ piece. I did similar things with van den Gheyn in my <a href="https://neilthornock.org/?piece=preeloodiooz1"><em>Preeloodiooz 1</em></a> and <a href="https://neilthornock.org/?piece=preeloodiooz2"><em>Preeloodiooz 2</em></a> for carillon.`,
+    description: `Take Beethoven’s <em>5 Variations “Rule Britannia,”</em> switch it from piano (booorrrringggg) to organ (yay!), pump it full of 21st-century juice, and then decide not to finish the project—<em>voila!</em>—you have the makings of a quirky postmodern organ piece. I did similar things with van den Gheyn in my <a href="https://neilthornock.org/?piece=preeloodiooz-1"><em>Preeloodiooz 1</em></a> and <a href="https://neilthornock.org/?piece=preeloodiooz-2"><em>Preeloodiooz 2</em></a> for carillon.`,
     score: "/scores/thornock-neil-beethovens-rule-britannia.pdf"
   },
 
@@ -1554,7 +1555,7 @@ caithness: {
 
 // CARILLON
   
-bookofbronze: {
+"book-of-bronze": {
   title: "Book of Bronze",
   movements: [
     "Evening Reflection",
@@ -1568,41 +1569,41 @@ bookofbronze: {
   score: "/scores/thornock-neil-bookofbronze.pdf"
 },
 
-campanarium1: {
+"campanarium-1": {
   title: "Campanarium 1",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-campanarium1.pdf",
   youtube: "https://www.youtube.com/watch?v=jP5UuWXUHS4"
 },
 
-campanarium2: {
+"campanarium-2": {
   title: "Campanarium 2",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-campanarium2.pdf",
   youtube: "https://www.youtube.com/watch?v=xrZXG7S3A3I"
 },
 
-campanarium3: {
+"campanarium-3": {
   title: "Campanarium 3",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-campanarium3.pdf"
 },
 
-carillonbooklet: {
+"carillon-booklet": {
   title: "Carillon Booklet",
   movementInfo: "Five movements",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-carillon-booklet.pdf"
 },
 
-ceremonialpreludes: {
+"ceremonial-preludes": {
   title: "Ceremonial Preludes",
   movementInfo: "Six movements",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-ceremonial-preludes.pdf"
 },
 
-cleardance: {
+"clear-dance": {
   title: "Clear Dance",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-cleardance.pdf"
@@ -1614,20 +1615,20 @@ construction: {
   score: "/scores/thornock-neil-construction.pdf"
 },
 
-dandelionslowdrag: {
+"dandelion-slow-drag": {
   title: "Dandelion Slow Drag",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-dandelionslowdrag.pdf",
   youtube: "https://www.youtube.com/watch?v=0f7nvNXaRSI"
 },
 
-dawnwalk: {
+"dawn-walk": {
   title: "Dawn Walk",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-dawnwalk.pdf"
 },
 
-duskdescending: {
+"dusk-descending": {
   title: "Dusk Descending",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-dusk-descending.pdf",
@@ -1646,7 +1647,7 @@ fantasy: {
   score: "/scores/thornock-neil-fantasy.pdf"
 },
 
-fantasyonenglishfolktunesno1: {
+"fantasy-on-english-folk-tunes-1": {
   title: "Fantasy on English Folk Tunes No. 1",
   movements: [
     "Greensleeves",
@@ -1654,24 +1655,25 @@ fantasyonenglishfolktunesno1: {
     "Oh Waly, Waly, Gin Love Be Bonny",
     "Lovely Joan"
   ],
+  description: `Four fantasies, really, on some folk tunes that I find just wonky enough to captivate me. It seems that at some point I was planning on a second set of English folk tunes. Well ... it never happened.`,
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-fantasyonenglishfolktunes1.pdf"
 },
 
-fastdances: {
+"fast-dances": {
   title: "Fast Dances",
   movementInfo: "Four dances",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-fastdances.pdf"
 },
 
-festivalprelude: {
+"festival-prelude": {
   title: "Festival Prelude",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-festival-prelude.pdf"
 },
 
-fivefancies: {
+"five-fancies": {
   title: "Five Fancies",
   instrumentation: "Carillon",
   extScore: {
@@ -1680,7 +1682,7 @@ fivefancies: {
   }
 },
 
-fivefantasiesonromaniancarols: {
+"five-fantasies-on-romanian-carols": {
   title: "Five Fantasies on Romanian Carols",
   movements: [
     "Doamne Isuse Hristoase",
@@ -1693,7 +1695,7 @@ fivefantasiesonromaniancarols: {
   score: "/scores/thornock-neil-five-fantasies-on-romanian-carols.pdf"
 },
 
-halfsteptwostep: {
+"half-step-two-step": {
   title: "Half Step Two Step",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-half-step-two-step.pdf"
@@ -1702,6 +1704,7 @@ halfsteptwostep: {
 hypergoxary: {
   title: "Hypergoxary",
   instrumentation: "Carillon",
+  description: "What is with me and my strange titles?",
   score: "/scores/thornock-neil-hypergoxary.pdf"
 },
 
@@ -1717,9 +1720,10 @@ impressions: {
   score: "/scores/thornock-neil-impressions.pdf"
 },
 
-lavendershroud: {
+"lavender-shroud": {
   title: "Lavender Shroud",
   instrumentation: "Carillon",
+  description: `A carillon transcription of the third movement of my violin-piano piece <a href="https://neilthornock.org/?piece=crust-of-azure"><em>A Crust of Azure</em></a>.`,
   score: "/scores/thornock-neil-lavender-shroud.pdf"
 },
 
@@ -1729,7 +1733,7 @@ litany: {
   score: "/scores/thornock-neil-litany.pdf"
 },
 
-litanychaconne: {
+"litany-chaconne": {
   title: "Litany-Chaconne",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-litanychaconne.pdf"
@@ -1755,7 +1759,7 @@ meditation: {
   score: "/scores/thornock-neil-meditation.pdf"
 },
 
-morningdance: {
+"morning-dance": {
   title: "Morning Dance",
   instrumentation: "Carillon",
   extScore: {
@@ -1808,7 +1812,7 @@ octogoxary: {
   score: "/scores/thornock-neil-octogoxary.pdf"
 },
 
-oldforms: {
+"old-forms": {
   title: "Old Forms",
   movements: [
     "Ciaconna",
@@ -1841,7 +1845,7 @@ oval: {
   score: "/scores/thornock-neil-oval.pdf"
 },
 
-patriotictriptych: {
+"patriotic-triptych": {
   title: "Patriotic Triptych",
   movements: [
     "You’re a Grand Old Flag",
@@ -1853,22 +1857,25 @@ patriotictriptych: {
   youtube: "https://www.youtube.com/watch?v=S1WMGivR5_8"
 },
 
-phantasmagoriacamptownraces: {
+"phantasmagoria-camptown-races": {
   title: "Phantasmagoria (Camptown Races)",
   instrumentation: "Carillon",
+  description: `One of a set of phantasmagorias; see also <a href="https://neilthornock.org/?piece=phantasmagoria-partita"><em>Phantasmagoria (Partita)</em></a> and <a href="https://neilthornock.org/?piece=phantasmagoria-westminster"><em>Phantasmagoria (Westminster)</em></a>.`,
   score: "/scores/thornock-neil-phantasmagoria-camptown.pdf"
 },
 
-phantasmagoriapartita: {
+"phantasmagoria-partita": {
   title: "Phantasmagoria (Partita)",
   instrumentation: "Carillon",
+  description: `One of a set of phantasmagorias; see also <a href="https://neilthornock.org/?piece=phantasmagoria-camptown-races"><em>Phantasmagoria (Camptown Races)</em></a> and <a href="https://neilthornock.org/?piece=phantasmagoria-westminster"><em>Phantasmagoria (Westminster)</em></a>.`,
   score: "/scores/thornock-neil-phantasmagoria-partita.pdf",
   youtube: "https://www.youtube.com/watch?v=k9EXiGZqgm8"
 },
 
-phantasmagoriawestminster: {
+"phantasmagoria-westminster": {
   title: "Phantasmagoria (Westminster)",
   instrumentation: "Carillon",
+  description: `One of a set of phantasmagorias; see also <a href="https://neilthornock.org/?piece=phantasmagoria-camptown-races"><em>Phantasmagoria (Camptown Races)</em></a> and <a href="https://neilthornock.org/?piece=phantasmagoria-partita"><em>Phantasmagoria (Partita)</em></a>.`,
   score: "/scores/thornock-neil-phantasmagoria-westminster.pdf",
   youtube: "https://www.youtube.com/watch?v=h2kG44-glCg"
 },
@@ -1880,19 +1887,19 @@ polyjamitron: {
   youtube: "https://www.youtube.com/watch?v=J-ZYUkHAlyo"
 },
 
-preeloodiooz1: {
+"preeloodiooz-1": {
   title: "Preeloodiooz 1",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-preeloodiooz1.pdf"
 },
 
-preeloodiooz2: {
+"preeloodiooz-2": {
   title: "Preeloodiooz 2",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-preeloodiooz2.pdf"
 },
 
-preludeandchaconne: {
+"prelude-and-chaconne": {
   title: "Prelude and Chaconne",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-prelude-and-chaconne.pdf"
@@ -1920,7 +1927,7 @@ quadmode: {
   score: "/scores/thornock-neil-quadmode.pdf"
 },
 
-raccoonrag: {
+"raccoon-rag": {
   title: "Raccoon Rag",
   movements: [
     "Nocturnal Jaunt",
@@ -1932,19 +1939,19 @@ raccoonrag: {
   youtube: "https://www.youtube.com/watch?v=GvZh1u1SwIk"
 },
 
-reddance: {
+"red-dance": {
   title: "Red Dance",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-red-dance.pdf"
 },
 
-redhorizon: {
+"red-horizon": {
   title: "Red Horizon",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-red-horizon.pdf"
 },
 
-saltyraisin: {
+"salty-raisin": {
   title: "Salty Raisin",
   project: "New Ragtime",
   instrumentation: "Piano",
@@ -1959,7 +1966,7 @@ serenade: {
   score: "/scores/thornock-neil-serenade.pdf"
 },
 
-slowdances: {
+"slow-dances": {
   title: "Slow Dances",
   movementInfo: "Three dances",
   instrumentation: "Carillon",
@@ -1967,14 +1974,15 @@ slowdances: {
   youtube: "https://www.youtube.com/watch?v=q38fUhvikiY"
 },
 
-slowsofteven: {
+"slow-soft-even": {
   title: "slow-soft-even",
   movementInfo: "Three movements",
-  instrumentation: "Carillon",
+  instrumentation: "Carillon or piano",
+  instrumentationFilters: ["carillon", "piano"],
   score: "/scores/thornock-neil-slowsofteven.pdf"
 },
 
-carillonsonata: {
+"carillon-sonata": {
   title: "Sonata (carillon)",
   instrumentation: "Carillon",
   description: `First prize in the 2004 Franco Composition Contest of the Guild of Carillonneurs in North America.`,
@@ -1984,25 +1992,25 @@ carillonsonata: {
   }
 },
   
-carillonsonata2: {
+"carillon-sonata-2": {
   title: "Sonata 2 (carillon)",
   instrumentation: "Carillon"
 },
 
-carillonsonata3: {
+"carillon-sonata-3": {
   title: "Sonata 3 (carillon)",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-sonata-3.pdf"
 },
 
-sonatinetypiqueatypique: {
+"sonatine-typique-atypique": {
   title: "Sonatine Typique / Atypique",
   movementInfo: "Six movements",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-sonatine-typique-atypique.pdf"
 },
 
-summerpieces: {
+"summer-pieces": {
   title: "Summer Pieces",
   movements: [
     "Rain Garden",
@@ -2014,26 +2022,26 @@ summerpieces: {
   score: "/scores/thornock-neil-summerpieces.pdf"
 },
 
-threepieces: {
+"three-pieces": {
   title: "Three Pieces",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-three-pieces.pdf"
 },
 
-threetunesfromfloraememoriae: {
+"three-tunes-from-florae-memoriae": {
   title: "Three Tunes from Florae Memoriae",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-three-tunes-florae.pdf"
 },
 
-threeyankeetunesmithsongs: {
+"three-yankee-tunesmith-songs": {
   title: "Three Yankee Tunesmith Songs",
   movements: ["Heroism", "When Jesus Wept", "Northfield"],
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-three-yankee-tunes.pdf"
 },
 
-toccatagloriosa: {
+"toccata-gloriosa": {
   title: "Toccata Gloriosa",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-toccata-gloriosa.pdf"
@@ -2045,13 +2053,13 @@ toccatina: {
   score: "/scores/thornock-neil-toccatina.pdf"
 },
 
-tokenmoon: {
+"token-moon": {
   title: "Token Moon",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-tokenmoon.pdf"
 },
 
-toytinker: {
+"toy-tinker": {
   title: "Toy Tinker",
   instrumentation: "Carillon",
   score: "/scores/thornock-neil-toy-tinker.pdf"
@@ -2064,10 +2072,14 @@ twilight: {
   score: "/scores/thornock-neil-twilight.pdf"
 },
 
-uncertainlandscape: {
+"uncertain-landscape": {
   title: "Uncertain Landscape",
   instrumentation: "Carillon",
-  movements: ["Grey Trees", "Blam!", "Legend"]
+  movements: ["Grey Trees", "Blam!", "Legend"],
+  extScore: {
+    href: "https://www.gcna.org/music-store#!/Uncertain-Landscape/p/107835372",
+    label: "Purchase score from GCNA ↗"
+  }
 },
 
 waltzes: {
@@ -2077,7 +2089,7 @@ waltzes: {
   score: "/scores/thornock-neil-waltzes.pdf"
 },
 
-whimsicaldances: {
+"whimsical-dances": {
   title: "Whimsical Dances",
   movementInfo: "Five dances",
   instrumentation: "Carillon",
@@ -2124,7 +2136,7 @@ Organ transcription available <a href="https://neilthornock.org/?piece=moon-kiss
   youtube: "https://youtu.be/TxJ_vI2S6Rg"
 },
 
-sonatinaviolin: {
+"sonatina-violin": {
   title: "Sonatina",
   instrumentation: "Violin and piano",
   instrumentationFilters: ["violin"],
@@ -2151,7 +2163,7 @@ edotudes: {
   youtube: "https://www.youtube.com/watch?v=Hkg25ppUcik&list=PLLo_KrfM9ZY_9ftrr7_8c4HlVONUraSyu"
 },
 
-meadowsunbeam: {
+"meadow-sunbeam": {
   title: "Meadow Sunbeam",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
@@ -2159,7 +2171,7 @@ meadowsunbeam: {
   youtube: "https://www.youtube.com/watch?v=ev2thf5QRhs",
 },
 
-underthecanyonbridge: {
+"under-the-canyon-bridge": {
   title: "Under the Canyon Bridge on a Rainy Day",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
@@ -2167,7 +2179,7 @@ underthecanyonbridge: {
   youtube: "https://www.youtube.com/watch?v=qL3TrIdpxhU"
 },
  
-duskonthehillside: {
+"dusk-on-the-hillside": {
   title: "Dusk on the Hillside",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
@@ -2175,7 +2187,7 @@ duskonthehillside: {
   youtube: "https://www.youtube.com/watch?v=DJWONwdN2Xg"
 },
  
-springnocturne: {
+"spring-nocturne": {
   title: "Spring Nocturne",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
@@ -2183,7 +2195,7 @@ springnocturne: {
   youtube: "https://youtube.com/shorts/CDspRs22A7U"
 },
  
-rivermagic: {
+"river-magic": {
   title: "River Magic",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
@@ -2191,7 +2203,7 @@ rivermagic: {
   youtube: "https://www.youtube.com/watch?v=qeg-tAfDodM"
 },
  
-mountaindawn: {
+"mountain-dawn": {
   title: "Mountain Dawn",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
@@ -2199,7 +2211,7 @@ mountaindawn: {
   youtube: "https://www.youtube.com/watch?v=lP00ZlTkW4M"
 },
 
-springalbum: {
+"spring-album": {
   title: "Spring (album)",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal", "electronic"],
@@ -2215,7 +2227,7 @@ springalbum: {
   youtube: "https://www.youtube.com/watch?v=ev2thf5QRhs&list=PLLo_KrfM9ZY8p_l2jpd7JwTMb-p2U9vTa"
 },
 
-perkylittleorangethings: {
+"perky-little-orange-things": {
   title: "Perky Little Orange Things",
   instrumentation: "Electronic",
   instrumentationFilters: ["microtonal"],
