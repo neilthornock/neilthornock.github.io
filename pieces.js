@@ -1444,6 +1444,16 @@ caithness: {
   youtube: "https://www.youtube.com/playlist?list=PLLo_KrfM9ZY_tolbFvne-LVdAoTfbP1yG"
 },
 
+"o-come-o-come-emmanuel-2026": {
+  title: "O Come, O Come, Emmanuel (2026)",
+  instrumentation: "Organ",
+  description: `A setting featuring both quiet/slow and fast/loud alternative endings. Written for and performed by Tammy for our church Christmas service. The recording is of her at the organ.`,
+  project: "Hymn Settings",
+  score: "/scores/thornock-neil-o-come-o-come-emmanuel-2026.pdf",
+  youtube: "https://youtu.be/a7hULwAS3eU"
+},
+
+
   "sweet-is-the-work": {
     title: "Sweet Is the Work",
     instrumentation: "Organ",
